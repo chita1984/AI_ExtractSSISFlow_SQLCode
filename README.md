@@ -110,6 +110,8 @@ that folder and is also available through the download button.
 
 ## Deploy on Streamlit Community Cloud
 
+**Live app:** [AI Extract SSIS Flow & SQL Code](https://chita1984-ai-extractssisflow-sqlcode-app-zy7shx.streamlit.app/)
+
 Push this repository to GitHub, then create an app in
 [Streamlit Community Cloud](https://share.streamlit.io/) using `app.py` as the
 entrypoint. The app installs dependencies from `requirements.txt`. No secrets
