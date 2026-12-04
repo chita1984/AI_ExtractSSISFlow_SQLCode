@@ -1,0 +1,7 @@
+openpyxl>=3.1,<4
+streamlit>=1.46,<2
+pyodbc>=5,<6
+Pillow>=9.2,<14
+
+# Optional LLM support:
+# pip install langchain langchain-openai
